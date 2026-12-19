@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "id": "nativekeyblocker",
   "name": "屏蔽原生热键",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "postId": "25",
   "author": "apples1949",
   "description": "把游戏自带的 6 个战斗快捷键（1=铲子、2=切卡栏前置、3=植物血量、4=僵尸血量、5=加速、0=手套）各自做成独立开关，默认全屏蔽。屏蔽后这些按键不再触发游戏原生功能（比如按 1 不再举铲子），给其它改键 Mod 腾出按键；关闭某个开关即可恢复对应原生热键。",
@@ -108,14 +108,14 @@
       "type": "text",
       "label": "更新内容",
       "group": "关于",
-      "content": "v1.0.0 · 2026-10-11\n首版：游戏自带 6 个战斗热键（1 铲子 / 2 切卡栏前置 / 3 植物血量 / 4 僵尸血量 / 5 加速 / 0 手套）各自独立开关屏蔽，默认全屏蔽；卸载自动还原。"
+      "content": "v1.0.1 · 2026-12-20（适配游戏 0.35.0）\n· 以 .NET 10 重新编译并对 0.35.0 宿主（Godot 4.8）实际加载验证，适配新版运行时与元数据（宿主多个公开字段改为属性，旧二进制可能出现 MissingField/MissingMethod）。\n\nv1.0.0 · 2026-10-11\n首版：游戏自带 6 个战斗热键（1 铲子 / 2 切卡栏前置 / 3 植物血量 / 4 僵尸血量 / 5 加速 / 0 手套）各自独立开关屏蔽，默认全屏蔽；卸载自动还原。"
     },
     {
       "key": "aboutAuthor",
       "type": "richtext",
       "label": "作者与链接",
       "group": "关于",
-      "content": "屏蔽原生热键 v1.0.0 · 作者：apples1949\n\n[url=https://space.bilibili.com/186773722]B 站空间[/url]\n[url=https://apples1949.lanzouc.com/b007uuknqd]蓝奏云下载（密码 762b）[/url]\n\n本模组为玩家自制 Mod，与《植物大战僵尸杂交重制版》官方无隶属关系。\n赞助：微信扫码支持作者（见下方收款码图片）。"
+      "content": "屏蔽原生热键 v1.0.1 · 作者：apples1949\n\n[url=https://space.bilibili.com/186773722]B 站空间[/url]\n[url=https://apples1949.lanzouc.com/b007uuknqd]蓝奏云下载（密码 762b）[/url]\n\n本模组为玩家自制 Mod，与《植物大战僵尸杂交重制版》官方无隶属关系。\n赞助：微信扫码支持作者（见下方收款码图片）。"
     }
   ]
 }
